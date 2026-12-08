@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Client Questionnaire | Sheena Smith, REALTOR®</title>
+<meta name="description" content="Tell Sheena Smith, Georgia REALTOR®, what you're looking for: buying, selling, land, commercial, investing or auctions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#1d1a20;--soft:#5d5662;--accent:#9c2b4e;--tint:#f8eef2;--line:#e6dde2;--field:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#141116;--ink:#f3eef1;--soft:#b8adb4;--accent:#e2799b;--tint:#241a20;--line:#3a3037;--field:#1c171b}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+header{background:var(--accent);color:#fff;padding:36px max(5vw,18px) 40px}
+header .wrap,main,footer .wrap{max-width:760px;margin:0 auto}
+.mono{display:inline-grid;place-items:center;width:52px;height:52px;border:2px solid #fff;border-radius:50%;font:22px "DM Serif Display",serif;margin-bottom:14px}
+h1{font:clamp(30px,6vw,46px)/1.08 "DM Serif Display",serif;margin:0 0 10px;text-wrap:balance}
+header p{margin:0;max-width:60ch;opacity:.95}
+header a{color:#fff}
+main{padding:28px max(5vw,18px) 40px}
+fieldset{border:0;border-top:1px solid var(--line);margin:0;padding:28px 0 10px}
+fieldset[hidden]{display:none}
+legend{font:26px/1.15 "DM Serif Display",serif;padding:0;margin-bottom:6px}
+.hint{color:var(--soft);font-size:15px;margin:0 0 16px}
+label.q{display:block;font-weight:600;margin:18px 0 8px}
+input[type=text],input[type=email],input[type=tel],select,textarea{width:100%;font:16px Inter,sans-serif;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--field);color:var(--ink);min-height:46px}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:3px solid color-mix(in srgb,var(--accent) 35%,transparent);border-color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+@media(max-width:600px){.two{grid-template-columns:1fr}}
+.chip{display:flex;align-items:center;gap:10px;padding:11px 14px;border:1.5px solid var(--line);border-radius:10px;cursor:pointer;min-height:46px;font-size:15px}
+.chip:has(input:checked){border-color:var(--accent);background:var(--tint)}
+.chip input{accent-color:var(--accent);width:18px;height:18px;flex:none;margin:0}
+.req{color:var(--accent)}
+.callout{background:var(--tint);border-radius:14px;padding:18px 20px;margin-top:8px}
+.callout legend{float:left;width:100%}
+button{font:600 17px Inter,sans-serif;background:var(--accent);color:#fff;border:0;border-radius:12px;padding:16px 28px;cursor:pointer;min-height:52px;width:100%;margin-top:22px}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.err{color:var(--accent);font-weight:600;margin-top:10px}
+.hp{position:absolute;left:-9999px}
+#thanks{display:none;text-align:center;padding:60px 0}
+#thanks h2{font:34px "DM Serif Display",serif;margin:0 0 10px}
+body.done #thanks{display:block}body.done #intake{display:none}
+footer{border-top:1px solid var(--line);padding:24px max(5vw,18px);font-size:14px;color:var(--soft)}
+footer a{color:var(--accent)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="mono" aria-hidden="true">SS</div>
+  <h1>Let's find out what you need</h1>
+  <p>Thank you for reaching out. These questions take about 5 minutes. Check boxes or write in your own words, and skip anything that doesn't apply. Your answers go straight to me so I can start searching for you right away.<br><strong>Sheena Smith, Georgia REALTOR®</strong> · <a href="tel:+16782657745">678-265-7745</a></p>
+</div></header>
+
+<main>
+<div id="thanks">
+  <h2>Thank you! I've got your answers.</h2>
+  <p>I'll review everything and reach out soon. If it's urgent, call or text me at <a href="tel:+16782657745">678-265-7745</a>.</p>
+  <p><a href="https://sheenasmithrealtor-propertysource.github.io/Sheena-Smith-Realtor/">Visit my website</a></p>
+</div>
+
+<form id="intake" action="https://formsubmit.co/sheenasmithrealtor@gmail.com" method="POST">
+<input type="hidden" name="_subject" id="subj" value="New Client Questionnaire">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_next" id="next" value="">
+<input type="hidden" name="_autoresponse" value="Thank you for completing my client questionnaire! I received your answers and will be in touch soon. If anything is urgent, call or text me at 678-265-7745. - Sheena Smith, Georgia REALTOR®, Premier Agent Network">
+<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+<fieldset>
+  <legend>About you</legend>
+  <div class="two">
+    <div><label class="q" for="name">Full name <span class="req">*</span></label><input type="text" id="name" name="Name" required autocomplete="name"></div>
+    <div><label class="q" for="email">Email <span class="req">*</span></label><input type="email" id="email" name="email" required autocomplete="email"></div>
+    <div><label class="q" for="phone">Phone</label><input type="tel" id="phone" name="Phone" autocomplete="tel"></div>
+    <div><label class="q" for="besttime">Best time to reach you</label><input type="text" id="besttime" name="Best time to reach" placeholder="e.g. weekday evenings"></div>
+  </div>
+  <label class="q">How do you prefer I contact you?</label>
+  <div class="grid" data-group="Preferred contact">
+    <label class="chip"><input type="checkbox" value="Phone call">Phone call</label>
+    <label class="chip"><input type="checkbox" value="Text">Text</label>
+    <label class="chip"><input type="checkbox" value="Email">Email</label>
+  </div>
+</fieldset>
+
+<fieldset>
+  <legend>What are you looking to do?</legend>
+  <p class="hint">Check everything that applies. More questions will open based on your choices.</p>
+  <div class="grid" data-group="Looking to" id="goals">
+    <label class="chip"><input type="checkbox" value="Buy a home" data-show="buy">Buy a home</label>
+    <label class="chip"><input type="checkbox" value="Sell a property" data-show="sell">Sell a property</label>
+    <label class="chip"><input type="checkbox" value="Buy land / lots" data-show="land">Buy land / lots</label>
+    <label class="chip"><input type="checkbox" value="Sell land / lots" data-show="sell land">Sell land / lots</label>
+    <label class="chip"><input type="checkbox" value="Commercial property" data-show="comm">Commercial property</label>
+    <label class="chip"><input type="checkbox" value="Investment / rental property" data-show="buy">Investment / rental</label>
+    <label class="chip"><input type="checkbox" value="Auctions" data-show="auction">Auctions</label>
+    <label class="chip"><input type="checkbox" value="New construction" data-show="buy">New construction</label>
+    <label class="chip"><input type="checkbox" value="Inherited / estate / probate property" data-show="sell">Inherited / estate property</label>
+    <label class="chip"><input type="checkbox" value="Relocating to the area" data-show="buy">Relocating</label>
+    <label class="chip"><input type="checkbox" value="Rent / lease">Rent or lease</label>
+    <label class="chip"><input type="checkbox" value="Just exploring / want advice">Just exploring</label>
+  </div>
+  <label class="q">Property type(s)</label>
+  <div class="grid" data-group="Property types">
+    <label class="chip"><input type="checkbox" value="Single-family home">Single-family home</label>
+    <label class="chip"><input type="checkbox" value="Townhome / condo">Townhome / condo</label>
+    <label class="chip"><input type="checkbox" value="Multi-family (duplex+)">Multi-family</label>
+    <label class="chip"><input type="checkbox" value="Land / lots / acreage">Land / lots / acreage</label>
+    <label class="chip"><input type="checkbox" value="Commercial">Commercial</label>
+    <label class="chip"><input type="checkbox" value="Farm / ranch">Farm / ranch</label>
+    <label class="chip"><input type="checkbox" value="Manufactured / mobile">Manufactured / mobile</label>
+    <label class="chip"><input type="checkbox" value="Luxury">Luxury</label>
+  </div>
+  <label class="q" for="timeline">When would you like to make a move?</label>
+  <select id="timeline" name="Timeline"><option value="">Choose one</option><option>As soon as possible</option><option>Within 30 days</option><option>1–3 months</option><option>3–6 months</option><option>6–12 months</option><option>Just planning ahead</option></select>
+</fieldset>
+
+<fieldset class="callout">
+  <legend>Where should I search, and what for?</legend>
+  <p class="hint">Tell me upfront what you want me to look for first.</p>
+  <label class="q" for="first">What do you want me to search for right away? <span class="req">*</span></label>
+  <textarea id="first" name="Search for first" required placeholder="e.g. 3 bed / 2 bath ranch under $300k with a fenced yard, close to I-20"></textarea>
+  <label class="q">State</label>
+  <div class="grid" data-group="State">
+    <label class="chip"><input type="checkbox" value="Georgia">Georgia</label>
+    <label class="chip"><input type="checkbox" value="Florida">Florida</label>
+  </div>
+  <label class="q">What side of town?</label>
+  <div class="grid" data-group="Side of town">
+    <label class="chip"><input type="checkbox" value="North side">North side</label>
+    <label class="chip"><input type="checkbox" value="South side">South side</label>
+    <label class="chip"><input type="checkbox" value="East side">East side</label>
+    <label class="chip"><input type="checkbox" value="West side">West side</label>
+    <label class="chip"><input type="checkbox" value="Downtown / in town">Downtown / in town</label>
+    <label class="chip"><input type="checkbox" value="Suburbs / outside the city">Suburbs</label>
+    <label class="chip"><input type="checkbox" value="Rural / country">Rural / country</label>
+    <label class="chip"><input type="checkbox" value="Open to anywhere">Open to anywhere</label>
+  </div>
+  <label class="q" for="areas">Specific cities, counties, neighborhoods, or zip codes</label>
+  <input type="text" id="areas" name="Cities / counties / neighborhoods" placeholder="e.g. Douglasville, Cobb County, 30135">
+  <div class="two">
+    <div><label class="q" for="commute">Anywhere you need to be close to?</label><input type="text" id="commute" name="Close to (work, family, etc.)" placeholder="work, family, church, highway"></div>
+    <div><label class="q" for="schools">School district preference</label><input type="text" id="schools" name="School district"></div>
+  </div>
+  <label class="q" for="avoid">Any areas you want to avoid?</label>
+  <input type="text" id="avoid" name="Areas to avoid">
+</fieldset>
+
+<fieldset data-sec="buy" hidden>
+  <legend>Buying</legend>
+  <div class="two">
+    <div><label class="q" for="price">Price range</label><input type="text" id="price" name="Buy price range" placeholder="e.g. $250k–$325k"></div>
+    <div><label class="q" for="fin">How will you pay?</label>
+      <select id="fin" name="Financing"><option value="">Choose one</option><option>Cash</option><option>Conventional loan</option><option>FHA loan</option><option>VA loan</option><option>USDA loan</option><option>Not sure yet</option></select></div>
+    <div><label class="q" for="preapp">Pre-approved?</label>
+      <select id="preapp" name="Pre-approved"><option value="">Choose one</option><option>Yes, I have a letter</option><option>In progress</option><option>Not yet, I'd like a lender referral</option><option>Paying cash</option></select></div>
+    <div><label class="q" for="beds">Bedrooms / bathrooms</label><input type="text" id="beds" name="Beds / baths" placeholder="e.g. 3+ bed, 2 bath"></div>
+  </div>
+  <label class="q">About you as a buyer</label>
+  <div class="grid" data-group="Buyer situation">
+    <label class="chip"><input type="checkbox" value="First-time buyer">First-time buyer</label>
+    <label class="chip"><input type="checkbox" value="Veteran / military">Veteran / military</label>
+    <label class="chip"><input type="checkbox" value="Currently renting">Currently renting</label>
+    <label class="chip"><input type="checkbox" value="Need to sell current home first">Need to sell first</label>
+    <label class="chip"><input type="checkbox" value="Downsizing">Downsizing</label>
+    <label class="chip"><input type="checkbox" value="Moving up / need more space">Moving up</label>
+  </div>
+  <label class="q">Must-haves</label>
+  <div class="grid" data-group="Must-haves">
+    <label class="chip"><input type="checkbox" value="Garage">Garage</label>
+    <label class="chip"><input type="checkbox" value="Basement">Basement</label>
+    <label class="chip"><input type="checkbox" value="One-story / ranch">One-story / ranch</label>
+    <label class="chip"><input type="checkbox" value="Large / fenced yard">Large or fenced yard</label>
+    <label class="chip"><input type="checkbox" value="Home office">Home office</label>
+    <label class="chip"><input type="checkbox" value="Pool">Pool</label>
+    <label class="chip"><input type="checkbox" value="No HOA">No HOA</label>
+    <label class="chip"><input type="checkbox" value="Move-in ready">Move-in ready</label>
+    <label class="chip"><input type="checkbox" value="Open to a fixer-upper">Open to a fixer-upper</label>
+    <label class="chip"><input type="checkbox" value="In-law suite">In-law suite</label>
+  </div>
+  <label class="q" for="wish">Anything else on your wish list or deal-breakers?</label>
+  <textarea id="wish" name="Wish list / deal-breakers"></textarea>
+</fieldset>
+
+<fieldset data-sec="sell" hidden>
+  <legend>Selling</legend>
+  <label class="q" for="saddr">Property address</label>
+  <input type="text" id="saddr" name="Property to sell - address">
+  <div class="two">
+    <div><label class="q" for="sreason">Main reason for selling</label><input type="text" id="sreason" name="Reason for selling" placeholder="relocating, downsizing, inherited..."></div>
+    <div><label class="q" for="sprice">Price you have in mind (if any)</label><input type="text" id="sprice" name="Seller price idea"></div>
+    <div><label class="q" for="scond">Property condition</label>
+      <select id="scond" name="Condition"><option value="">Choose one</option><option>Move-in ready</option><option>Needs minor updates</option><option>Needs major repairs</option><option>Not sure</option></select></div>
+    <div><label class="q" for="socc">Who lives there now?</label>
+      <select id="socc" name="Occupancy"><option value="">Choose one</option><option>I live there</option><option>Tenant</option><option>Vacant</option><option>Family member</option></select></div>
+  </div>
+  <label class="q">Does any of this apply?</label>
+  <div class="grid" data-group="Seller situation">
+    <label class="chip"><input type="checkbox" value="Inherited / estate / probate">Inherited / estate / probate</label>
+    <label class="chip"><input type="checkbox" value="Still have a mortgage">Still have a mortgage</label>
+    <label class="chip"><input type="checkbox" value="Behind on payments">Behind on payments</label>
+    <label class="chip"><input type="checkbox" value="Buying another home after">Buying another home after</label>
+    <label class="chip"><input type="checkbox" value="Want a free home value report">Want a home value report</label>
+    <label class="chip"><input type="checkbox" value="Interested in selling at auction">Selling at auction</label>
+  </div>
+</fieldset>
+
+<fieldset data-sec="land" hidden>
+  <legend>Land &amp; lots</legend>
+  <div class="two">
+    <div><label class="q" for="acres">How much land?</label><input type="text" id="acres" name="Acreage wanted" placeholder="e.g. 1–5 acres"></div>
+    <div><label class="q" for="lprice">Land budget</label><input type="text" id="lprice" name="Land budget"></div>
+  </div>
+  <label class="q">What's the land for?</label>
+  <div class="grid" data-group="Land use">
+    <label class="chip"><input type="checkbox" value="Build a home">Build a home</label>
+    <label class="chip"><input type="checkbox" value="Manufactured home">Manufactured home</label>
+    <label class="chip"><input type="checkbox" value="Investment / hold">Investment / hold</label>
+    <label class="chip"><input type="checkbox" value="Farming / livestock">Farming / livestock</label>
+    <label class="chip"><input type="checkbox" value="Hunting / recreation">Hunting / recreation</label>
+    <label class="chip"><input type="checkbox" value="Subdivide / develop">Subdivide / develop</label>
+    <label class="chip"><input type="checkbox" value="Commercial development">Commercial development</label>
+  </div>
+  <label class="q">Needs</label>
+  <div class="grid" data-group="Land needs">
+    <label class="chip"><input type="checkbox" value="Public water">Public water</label>
+    <label class="chip"><input type="checkbox" value="Sewer">Sewer</label>
+    <label class="chip"><input type="checkbox" value="Septic OK">Septic OK</label>
+    <label class="chip"><input type="checkbox" value="Well OK">Well OK</label>
+    <label class="chip"><input type="checkbox" value="Road frontage">Road frontage</label>
+    <label class="chip"><input type="checkbox" value="Cleared">Cleared</label>
+    <label class="chip"><input type="checkbox" value="Wooded">Wooded</label>
+    <label class="chip"><input type="checkbox" value="No restrictions">No restrictions</label>
+  </div>
+</fieldset>
+
+<fieldset data-sec="comm" hidden>
+  <legend>Commercial</legend>
+  <label class="q">Type of commercial property</label>
+  <div class="grid" data-group="Commercial type">
+    <label class="chip"><input type="checkbox" value="Retail / storefront">Retail / storefront</label>
+    <label class="chip"><input type="checkbox" value="Office">Office</label>
+    <label class="chip"><input type="checkbox" value="Industrial / warehouse">Industrial / warehouse</label>
+    <label class="chip"><input type="checkbox" value="Restaurant">Restaurant</label>
+    <label class="chip"><input type="checkbox" value="Mixed use">Mixed use</label>
+    <label class="chip"><input type="checkbox" value="Church / nonprofit">Church / nonprofit</label>
+    <label class="chip"><input type="checkbox" value="Multi-family 5+ units">Multi-family 5+ units</label>
+    <label class="chip"><input type="checkbox" value="Commercial land">Commercial land</label>
+  </div>
+  <div class="two">
+    <div><label class="q" for="cbuy">Buy, sell or lease?</label>
+      <select id="cbuy" name="Commercial - buy/sell/lease"><option value="">Choose one</option><option>Buy</option><option>Sell</option><option>Lease</option><option>Not sure</option></select></div>
+    <div><label class="q" for="csize">Size / square feet</label><input type="text" id="csize" name="Commercial size"></div>
+    <div><label class="q" for="cbud">Budget or rent range</label><input type="text" id="cbud" name="Commercial budget"></div>
+    <div><label class="q" for="cbiz">Business or planned use</label><input type="text" id="cbiz" name="Business / planned use"></div>
+  </div>
+</fieldset>
+
+<fieldset>
+  <legend>Auctions</legend>
+  <label class="q" for="auc">How interested are you in auction properties?</label>
+  <select id="auc" name="Auction interest"><option value="">Choose one</option><option>Very interested</option><option>Somewhat, tell me more</option><option>Not interested</option></select>
+  <div data-sec="auction" hidden>
+  <label class="q">Which kinds?</label>
+  <div class="grid" data-group="Auction types">
+    <label class="chip"><input type="checkbox" value="Buying at auction">Buying at auction</label>
+    <label class="chip"><input type="checkbox" value="Selling through auction">Selling through auction</label>
+    <label class="chip"><input type="checkbox" value="Foreclosures / bank-owned">Foreclosures / bank-owned</label>
+    <label class="chip"><input type="checkbox" value="Tax / sheriff sales">Tax / sheriff sales</label>
+    <label class="chip"><input type="checkbox" value="Land auctions">Land auctions</label>
+    <label class="chip"><input type="checkbox" value="Online auctions">Online auctions</label>
+    <label class="chip"><input type="checkbox" value="Want to learn how auctions work">Learn how it works</label>
+  </div>
+  </div>
+</fieldset>
+
+<fieldset>
+  <legend>Other services</legend>
+  <p class="hint">Would any of these help you?</p>
+  <div class="grid" data-group="Other services">
+    <label class="chip"><input type="checkbox" value="Lender referral">Lender referral</label>
+    <label class="chip"><input type="checkbox" value="Market analysis">Market analysis</label>
+    <label class="chip"><input type="checkbox" value="Investment strategy">Investment strategy</label>
+    <label class="chip"><input type="checkbox" value="Estate / aging-parent planning">Estate / aging-parent planning</label>
+    <label class="chip"><input type="checkbox" value="Contractor / inspector referrals">Contractor / inspector referrals</label>
+    <label class="chip"><input type="checkbox" value="Property alerts by email">Property alerts by email</label>
+  </div>
+  <label class="q" for="other">Anything else I should know?</label>
+  <textarea id="other" name="Anything else"></textarea>
+  <label class="q" for="heard">How did you hear about me?</label>
+  <input type="text" id="heard" name="Heard about me from">
+  <button type="submit">Send my answers to Sheena</button>
+  <p class="err" id="err" hidden>Please fill in your name, email, and what you'd like me to search for.</p>
+</fieldset>
+</form>
+</main>
+
+<footer><div class="wrap">
+  Sheena Smith, Georgia REALTOR® · Premier Agent Network · GA License #448801<br>
+  <a href="tel:+16782657745">678-265-7745</a> · <a href="mailto:sheenasmithrealtor@gmail.com">sheenasmithrealtor@gmail.com</a> · <a href="https://sheenasmithrealtor-propertysource.github.io/Sheena-Smith-Realtor/">Website</a> · <a href="https://instagram.com/Sheenasmith_realtor">Instagram</a>
+</div></footer>
+
+<script>
+{
+  const f = document.getElementById('intake');
+  if (location.hash === '#thanks') document.body.classList.add('done');
+  document.getElementById('next').value = location.href.split('#')[0].split('?')[0] + '#thanks';
+
+  const update = () => {
+    const on = new Set();
+    f.querySelectorAll('[data-show]').forEach(c => { if (c.checked) c.dataset.show.split(' ').forEach(s => on.add(s)); });
+    const a = document.getElementById('auc').value;
+    if (a && a !== 'Not interested') on.add('auction');
+    f.querySelectorAll('[data-sec]').forEach(s => s.hidden = !on.has(s.dataset.sec));
+  };
+  f.addEventListener('change', update);
+  update();
+
+  f.addEventListener('submit', e => {
+    if (!f.checkValidity()) { e.preventDefault(); document.getElementById('err').hidden = false; f.reportValidity(); return; }
+    f.querySelectorAll('.gen').forEach(n => n.remove());
+    f.querySelectorAll('[data-group]').forEach(g => {
+      if (g.closest('[hidden]')) return;
+      const vals = [...g.querySelectorAll('input:checked')].map(i => i.value);
+      if (!vals.length) return;
+      const h = document.createElement('input');
+      h.type = 'hidden'; h.className = 'gen'; h.name = g.dataset.group; h.value = vals.join(', ');
+      f.appendChild(h);
+    });
+    f.querySelectorAll('[data-sec][hidden] input, [data-sec][hidden] select, [data-sec][hidden] textarea').forEach(i => i.disabled = true);
+    const n = document.getElementById('name').value.trim();
+    document.getElementById('subj').value = 'New Client Questionnaire: ' + n;
+  });
+}
+</script>
+</body>
+</html>
